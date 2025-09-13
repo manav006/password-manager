@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+.scrollbar-hidden {
+  scrollbar-width: auto; 
+}
+.scrollbar-hidden::-webkit-scrollbar {
+  height: 8px; 
+}
